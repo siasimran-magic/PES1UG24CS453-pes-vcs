@@ -10,6 +10,7 @@
 //   "100644 hello.txt\0" followed by 32 raw bytes of SHA-256
 //phase 2
 //using tree.c
+//we need binary tree format
 #include "tree.h"
 #include <stdio.h>
 #include <stdlib.h>
