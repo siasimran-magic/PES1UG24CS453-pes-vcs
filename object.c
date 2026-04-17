@@ -10,6 +10,7 @@
 // TODO functions:     object_write, object_read
 //using ssh
 // Implement object_write with directory sharding
+// Implement object_read with integrity verification
 #include "pes.h"
 #include <stdio.h>
 #include <stdlib.h>
